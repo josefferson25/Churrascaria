@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Churrascaria Boi na Brasa | Tradição desde 2008</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Churrascaria Boi na Brasa - Carnes nobres, tradição e excelência há mais de 15 anos."
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <!-- Icone Svg-->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='15' y='60' width='70' height='20' rx='5' fill='%23555'/%3E%3C!-- grelha --%3E%3Crect x='20' y='40' width='60' height='20' fill='%23333'/%3E%3C!-- carne --%3E%3Cellipse cx='50' cy='50' rx='20' ry='12' fill='%238b4513'/%3E%3C!-- fogo --%3E%3Cpath d='M30 70 L40 50 L50 65 L60 45 L70 70' fill='%23ff8c00' opacity='0.9'/%3E%3C/svg%3E"> 
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo-container">
+        <div class="logo">🔥 Boi na Brasa</div>
+        <div class="slogan">Tradição em churrasco</div>
+      </div>
+
+      <div class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+      </div>
+
+      <nav id="menu">
+        <a href="#home">Início</a>
+        <a href="#sobre">Sobre Nós</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#contato">Contato</a>
+        <a href="#localizacao">Localização</a>
+        <a
+          href="https://wa.me/5511999999999"
+          class="btn-whatsapp-nav"
+          target="_blank"
+        >
+          <i class="fab fa-whatsapp"></i> Pedir Agora
+        </a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+
+    <!-- Substitua todo o conteúdo da section.hero por este: -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="hero-badge"></div>
+        <h1>O verdadeiro sabor do churrasco gaúcho</h1>
+        <p class="hero-subtitle">
+          Carnes nobres selecionadas, tradição e excelência em cada corte.
+        </p>
+      </div>
+    </section>
+
+    <!-- SOBRE NÓS COM IMAGEM -->
+    <section id="sobre" class="sobre-section">
+      <div class="container">
+        <h2 class="section-title">Nossa História</h2>
+        <div class="sobre-content">
+          <div class="sobre-imagem">
+            <img
+              src="./assets/img/img1.jpg"
+              alt="Interior da Churrascaria Boi na Brasa"
+            />
+            <div class="sobre-destaque">
+              <div class="destaque-item">
+                <span class="numero">15+</span>
+                <span class="texto">Anos de tradição</span>
+              </div>
+              <div class="destaque-item">
+                <span class="numero">50+</span>
+                <span class="texto">Cortes especiais</span>
+              </div>
+            </div>
+          </div>
+          <div class="sobre-texto">
+            <h3>Mais de 15 anos servindo o melhor churrasco da região</h3>
+            <p>
+              Fundada em 2008 por um grupo de amigos gaúchos, a Churrascaria Boi
+              na Brasa nasceu do desejo de trazer a autêntica tradição do
+              churrasco sulista para São Paulo. Começamos como um pequeno
+              restaurante de bairro e, através da qualidade e sabor inigualável,
+              conquistamos nosso espaço no coração dos amantes de boa carne.
+            </p>
+            <p>
+              Nossa filosofia é simples: utilizar apenas carnes de primeira
+              qualidade, maturadas e preparadas no ponto exato, respeitando as
+              técnicas tradicionais do churrasco gaúcho. Cada corte é
+              selecionado cuidadosamente e preparado por nossos chefs
+              especializados.
+            </p>
+            <p>
+              Além do rodízio tradicional, oferecemos opções especiais para
+              eventos, festas e confraternizações. Nosso ambiente familiar e
+              acolhedor complementa a experiência gastronômica, tornando cada
+              visita memorável.
+            </p>
+            <div class="sobre-diferenciais">
+              <div class="diferencial">
+                <i class="fas fa-fire"></i>
+                <span>Churrasco no espeto</span>
+              </div>
+              <div class="diferencial">
+                <i class="fas fa-seedling"></i>
+                <span>Produtos frescos</span>
+              </div>
+              <div class="diferencial">
+                <i class="fas fa-award"></i>
+                <span>Qualidade garantida</span>
+              </div>
+              <div class="diferencial">
+                <i class="fas fa-users"></i>
+                <span>Ambiente familiar</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section id="cardapio" class="cardapio-section">
+      <div class="container">
+        <h2 class="section-title">Nosso Cardápio</h2>
+        <p class="section-subtitle">
+          Selecione os itens e faça seu pedido pelo WhatsApp
+        </p>
+
+        <div class="cardapio-categorias">
+          <button class="categoria-btn active" data-categoria="todos">
+            Todos
+          </button>
+          <button class="categoria-btn" data-categoria="carnes">
+            Carnes Nobres
+          </button>
+          <button class="categoria-btn" data-categoria="espetos">
+            Espetos
+          </button>
+          <button class="categoria-btn" data-categoria="acompanhamentos">
+            Acompanhamentos
+          </button>
+          <button class="categoria-btn" data-categoria="bebidas">
+            Bebidas
+          </button>
+        </div>
+
+        <div class="cards">
+          <!-- Carnes Nobres -->
+          <div class="card" data-categoria="carnes">
+            <img src="./assets/img/file-migno.jpg" alt="Picanha Premium" />
+            <div class="card-content">
+              <h3>Picanha Premium</h3>
+              <p>Corte nobre com gordura marmorizada, sal grosso e alho.</p>
+              <div class="card-footer">
+                <span class="preco">R$ 89,90/kg</span>
+                <button class="btn-pedir" data-item="Picanha Premium">
+                  Pedir
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-categoria="espetos">
+            <img src="./assets/img/rodizio.jpg" alt="Rodízio Completo" />
+            <div class="card-content">
+              <h3>Rodízio Completo</h3>
+              <p>15 cortes diferentes + saladas e acompanhamentos.</p>
+              <div class="card-footer">
+                <span class="preco">R$ 69,90/pessoa</span>
+                <button class="btn-pedir" data-item="Rodízio Completo">
+                  Pedir
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-categoria="carnes">
+            <img src="./assets/img/c1.jpg" alt="Fraldinha" />
+            <div class="card-content">
+              <h3>Fraldinha</h3>
+              <p>Suculenta e macia, temperada com ervas finas.</p>
+              <div class="card-footer">
+                <span class="preco">R$ 74,90/kg</span>
+                <button class="btn-pedir" data-item="Fraldinha">Pedir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-categoria="carnes">
+            <img src="./assets/img/contra-file.jpg" alt="Contra-filé" />
+            <div class="card-content">
+              <h3>Contra-filé</h3>
+              <p>Corte magro e saboroso, grelhado no ponto perfeito.</p>
+              <div class="card-footer">
+                <span class="preco">R$ 76,90/kg</span>
+                <button class="btn-pedir" data-item="Contra-filé">Pedir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-categoria="espetos">
+            <img src="./assets/img/linguica1.jpg" alt="Linguiça Artesanal" />
+            <div class="card-content">
+              <h3>Linguiça Artesanal</h3>
+              <p>Caseira, defumada e levemente apimentada.</p>
+              <div class="card-footer">
+                <span class="preco">R$ 32,90/unidade</span>
+                <button class="btn-pedir" data-item="Linguiça Artesanal">
+                  Pedir
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-categoria="espetos">
+            <img src="./assets/img/espeto-misto.jpg" alt="espeto-misto" />
+            <div class="card-content">
+              <h3>Espeto Misto</h3>
+              <p>Coração de frango, linguiça e bacon, grelhados no ponto.</p>
+              <div class="card-footer">
+                <span class="preco">R$ 28,90/porção</span>
+                <button class="btn-pedir" data-item="espeto-misto">
+                  Pedir
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-categoria="acompanhamentos">
+            <img src="./assets/img/queijo-coalho.jpg" alt="Queijo Coalho" />
+            <div class="card-content">
+              <h3>Queijo Coalho</h3>
+              <p>Grelhado até dourar, acompanha melado de cana.</p>
+              <div class="card-footer">
+                <span class="preco">R$ 24,90/porção</span>
+                <button class="btn-pedir" data-item="Queijo Coalho">
+                  Pedir
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-categoria="acompanhamentos">
+            <img src="./assets/img/farofa.jpg" alt="Farofa" />
+            <div class="card-content">
+              <h3>Farofa Crocante</h3>
+              <p>Farofa caseira com bacon, linguiça e cebolinha.</p>
+              <div class="card-footer">
+                <span class="preco">R$ 18,90/4 unidades</span>
+                <button class="btn-pedir" data-item="Farofa">Pedir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-categoria="acompanhamentos">
+            <img src="./assets/img/vinagrete1.jpg" alt="Vinagrete" />
+            <div class="card-content">
+              <h3>Vinagrete Especial</h3>
+              <p>Tomate, cebola, pimentão e pimenta, tempero da casa.</p>
+              <div class="card-footer">
+                <span class="preco">R$ 18,90/4 unidades</span>
+                <button class="btn-pedir" data-item="Vinagrete">Pedir</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-categoria="bebidas">
+            <img src="./assets/img/b5.jpg" alt="Refrigerantes e Sucos" />
+            <div class="card-content">
+              <h3>Refrigerantes e Sucos</h3>
+              <p>Variedade de bebidas geladas para acompanhar.</p>
+              <div class="card-footer">
+                <span class="preco">R$ 8,90</span>
+                <button class="btn-pedir" data-item="Bebidas">Pedir</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Opção alternativa 1 - Caipirinhas -->
+          <div class="card" data-categoria="bebidas">
+            <img src="./assets/img/chopp.jpg" alt="Chopp Artesanal" />
+            <div class="card-content">
+              <h3>Chopp Artesanal</h3>
+              <p>Chopp gelado da marca local, cremoso e saboroso.</p>
+              <div class="card-footer">
+                <span class="preco">R$ 22,90</span>
+                <button class="btn-pedir" data-item="Chopp Artesanal">
+                  Pedir
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Opção alternativa 2 - Águas e Sucos Naturais -->
+          <div class="card" data-categoria="bebidas">
+            <img
+              src="./assets/img/caipirinha.jpg"
+              alt="Tradicional, feita com limão, açúcar e cachaça artesanal."
+            />
+            <div class="card-content">
+              <h3>Caipirinha</h3>
+              <p>Tradicional, feita com limão, açúcar e cachaça artesanal.</p>
+              <div class="card-footer">
+                <span class="preco">R$ 14,90</span>
+                <button class="btn-pedir" data-item="Caipirinha">Pedir</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cardapio-cta">
+          <p>Faça seu pedido completo pelo WhatsApp!</p>
+          <a
+            href="https://wa.me/5511999999999?text=Olá! Gostaria de fazer um pedido da Churrascaria Boi na Brasa."
+            class="btn-whatsapp-large"
+            target="_blank"
+          >
+            <i class="fab fa-whatsapp"></i> Fazer Pedido Completo
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO COM FORMULÁRIO -->
+    <section id="contato" class="contato-section">
+      <div class="container">
+        <h2 class="section-title">Fale Conosco</h2>
+        <p class="section-subtitle">
+          Entre em contato para reservas, pedidos ou informações
+        </p>
+
+        <div class="contato-grid">
+          <div class="contato-form">
+            <h3>Envie sua mensagem</h3>
+            <form id="formContato">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nome">Nome completo *</label>
+                  <input type="text" id="nome" name="nome" required />
+                </div>
+                <div class="form-group">
+                  <label for="telefone">Telefone *</label>
+                  <input type="tel" id="telefone" name="telefone" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" />
+              </div>
+
+              <div class="form-group">
+                <label for="assunto">Assunto *</label>
+                <select id="assunto" name="assunto" required>
+                  <option value="">Selecione...</option>
+                  <option value="reserva">Reserva de mesa</option>
+                  <option value="pedido">Pedido para viagem</option>
+                  <option value="evento">Orçamento para evento</option>
+                  <option value="duvida">Dúvida ou informação</option>
+                  <option value="reclamacao">Reclamação</option>
+                  <option value="elogio">Elogio</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="mensagem">Mensagem *</label>
+                <textarea
+                  id="mensagem"
+                  name="mensagem"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn-submit">Enviar Mensagem</button>
+              <div id="msg" class="mensagem-status"></div>
+            </form>
+          </div>
+
+          <div class="contato-info">
+            <h3>Outras formas de contato</h3>
+
+            <div class="info-item">
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <h4>Telefone</h4>
+                <p>(11) 9999-9999</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>E-mail</h4>
+                <p>contato@boinabrasa.com.br</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>Horário de Funcionamento</h4>
+                <p>Terça a Quinta: 18h às 23h</p>
+                <p>Sexta e Sábado: 18h à 00h</p>
+                <p>Domingo: 12h às 22h</p>
+                <p>Segunda: Fechado</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fab fa-whatsapp"></i>
+              <div>
+                <h4>Pedidos pelo WhatsApp</h4>
+                <p>Clique abaixo para pedir diretamente:</p>
+                <a
+                  href="https://wa.me/5511999999999?text=Olá! Gostaria de fazer um pedido."
+                  class="btn-whatsapp"
+                  target="_blank"
+                >
+                  <i class="fab fa-whatsapp"></i> Abrir WhatsApp
+                </a>
+              </div>
+            </div>
+
+            <div class="redes-sociais">
+              <h4>Siga-nos nas redes sociais</h4>
+              <div class="social-icons">
+                <a
+                  href="https://instagram.com/boinabrasa"
+                  target="_blank"
+                  class="social-icon instagram"
+                >
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a
+                  href="https://facebook.com/boinabrasa"
+                  target="_blank"
+                  class="social-icon facebook"
+                >
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a
+                  href="https://wa.me/5511999999999"
+                  target="_blank"
+                  class="social-icon whatsapp"
+                >
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+                <a
+                  href="https://www.tiktok.com/@boinabrasa"
+                  target="_blank"
+                  class="social-icon tiktok"
+                >
+                  <i class="fab fa-tiktok"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO COM MAPA AMPLIADO -->
+    <section id="localizacao" class="localizacao-section">
+      <div class="container">
+        <h2 class="section-title">Onde Estamos</h2>
+        <p class="section-subtitle">
+          Venha nos visitar ou peça delivery na região
+        </p>
+
+        <div class="localizacao-content">
+          <div class="mapa-ampliado">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.197837899178!2d-46.65867592464637!3d-23.56135416183964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%201000%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001310-100!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+
+          <div class="localizacao-info">
+            <div class="info-card">
+              <h3><i class="fas fa-map-marker-alt"></i> Endereço</h3>
+              <p>Avenida Paulista, 1000</p>
+              <p>Bela Vista - São Paulo, SP</p>
+              <p>CEP: 01310-100</p>
+            </div>
+
+            <div class="info-card">
+              <h3><i class="fas fa-truck"></i> Área de Delivery</h3>
+              <p>Entregamos em um raio de 10km</p>
+              <p>Taxa de entrega: R$ 8,90</p>
+              <p>Pedido mínimo: R$ 50,00</p>
+            </div>
+
+            <div class="info-card">
+              <h3><i class="fas fa-car"></i> Estacionamento</h3>
+              <p>Valet service disponível</p>
+              <p>Manobrista gratuito</p>
+              <p>30 vagas próprias</p>
+            </div>
+
+            <div class="info-card">
+              <h3><i class="fas fa-subway"></i> Como Chegar</h3>
+              <p>Metrô: Estação Trianon-Masp (Linha 2-Verde)</p>
+              <p>Ônibus: Parada Av. Paulista 1000</p>
+              <p>Acesso para deficientes</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-col">
+            <div class="logo">🔥 Boi na Brasa</div>
+            <p class="footer-desc">
+              Tradição em churrasco desde 2008. Carnes nobres, ambiente familiar
+              e atendimento de excelência.
+            </p>
+            <div class="footer-social">
+              <a href="https://instagram.com/boinabrasa" target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="https://facebook.com/boinabrasa" target="_blank"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="https://wa.me/5511999999999" target="_blank"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+              <a href="https://www.tiktok.com/@boinabrasa" target="_blank"
+                ><i class="fab fa-tiktok"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Links Rápidos</h4>
+            <ul>
+              <li><a href="#home">Início</a></li>
+              <li><a href="#sobre">Sobre Nós</a></li>
+              <li><a href="#cardapio">Cardápio</a></li>
+              <li><a href="#contato">Contato</a></li>
+              <li><a href="#localizacao">Localização</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Horários</h4>
+            <ul class="horarios">
+              <li>Terça a Quinta: <span>18h às 23h</span></li>
+              <li>Sexta e Sábado: <span>18h à 00h</span></li>
+              <li>Domingo: <span>12h às 22h</span></li>
+              <li>Segunda: <span>Fechado</span></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p>Receba nossas promoções e novidades:</p>
+            <form id="newsletterForm">
+              <input type="email" placeholder="Seu e-mail" required />
+              <button type="submit">Inscrever</button>
+            </form>
+            <div id="newsletterMsg"></div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="pagamento">
+            <span>Formas de pagamento:</span>
+            <div class="pagamento-icons">
+              <i class="fab fa-cc-visa" title="Visa"></i>
+              <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+              <i class="fab fa-cc-amex" title="American Express"></i>
+              <i class="fab fa-cc-paypal" title="PayPal"></i>
+              <i class="fas fa-money-bill-wave" title="Dinheiro"></i>
+              <i class="fas fa-pix" title="PIX"></i>
+            </div>
+          </div>
+          <p class="copyright">
+            © 2026 Churrascaria Boi na Brasa. Todos os direitos reservados.<br />
+            Desenvolvido por Josefferson.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- BOTÃO WHATSAPP FIXO -->
+    <a
+      href="https://wa.me/5511999999999?text=Olá! Gostaria de fazer um pedido."
+      class="whatsapp-float"
+      target="_blank"
+    >
+      <i class="fab fa-whatsapp"></i>
+      <span>Peça pelo WhatsApp</span>
+    </a>
+
+    <!-- BOTÃO VOLTAR AO TOPO -->
+    <button
+      id="btnTop"
+      class="alternative"
+      aria-label="Voltar ao topo da página"
+    >
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1249 @@
+/* RESET E VARIÁVEIS */
+:root {
+  --primary: #d32f2f;
+  --primary-dark: #b71c1c;
+  --secondary: #ff9800;
+  --dark: #1a1a1a;
+  --darker: #111;
+  --light: #f5f5f5;
+  --gray: #333;
+  --gray-light: #666;
+  --success: #4caf50;
+  --whatsapp: #25d366;
+  --instagram: #e4405f;
+  --facebook: #1877f2;
+  --tiktok: #000000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--darker);
+  color: var(--light);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* HEADER */
+header {
+  background: rgba(26, 26, 26, 0.95);
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  color: var(--secondary);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.slogan {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: -3px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+nav a {
+  color: var(--light);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+  position: relative;
+}
+
+nav a:hover {
+  color: var(--secondary);
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--secondary);
+  transition: width 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+.btn-whatsapp-nav {
+  background: var(--whatsapp);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s;
+}
+
+.btn-whatsapp-nav:hover {
+  background: #128c7e;
+  transform: translateY(-2px);
+  color: white;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  color: var(--light);
+  cursor: pointer;
+  background: var(--gray);
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("https://images.unsplash.com/photo-1544025162-d76694265947")
+      center/cover no-repeat fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 80px;
+}
+
+.hero-text {
+  max-width: 800px;
+  padding: 40px;
+  background: rgba(26, 26, 26, 0.85);
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 152, 0, 0.2);
+}
+
+.hero-text h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  color: var(--light);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-hero {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-hero:hover {
+  background: var(--primary-dark);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.btn-hero.whatsapp {
+  background: var(--whatsapp);
+}
+
+.btn-hero.whatsapp:hover {
+  background: #128c7e;
+}
+
+/* SEÇÃO SOBRE */
+.sobre-section {
+  padding: 100px 0;
+  background: var(--dark);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: var(--secondary);
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: var(--primary);
+  margin: 15px auto 30px;
+  border-radius: 2px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #aaa;
+  margin-bottom: 50px;
+  font-size: 1.1rem;
+}
+
+.sobre-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.sobre-imagem {
+  position: relative;
+}
+
+.sobre-imagem img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.sobre-destaque {
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 30px;
+  background: rgba(26, 26, 26, 0.9);
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.destaque-item {
+  text-align: center;
+}
+
+.destaque-item .numero {
+  display: block;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.destaque-item .texto {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.sobre-texto h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: var(--light);
+}
+
+.sobre-texto p {
+  margin-bottom: 15px;
+  color: #bbb;
+}
+
+.sobre-diferenciais {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.diferencial {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ddd;
+}
+
+.diferencial i {
+  color: var(--secondary);
+}
+
+/* CARDÁPIO */
+.cardapio-section {
+  padding: 100px 0;
+  background: var(--darker);
+}
+
+.cardapio-categorias {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.categoria-btn {
+  background: var(--gray);
+  color: var(--light);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.categoria-btn:hover {
+  background: var(--gray-light);
+}
+
+.categoria-btn.active {
+  background: var(--primary);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.card {
+  background: var(--dark);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+  border-color: rgba(255, 152, 0, 0.3);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: var(--light);
+}
+
+.card-content p {
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+  min-height: 60px;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.preco {
+  color: var(--secondary);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.btn-pedir {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 600;
+}
+
+.btn-pedir:hover {
+  background: var(--primary-dark);
+}
+
+.cardapio-cta {
+  text-align: center;
+  padding: 40px;
+  background: linear-gradient(135deg, var(--dark), var(--darker));
+  border-radius: 15px;
+  margin-top: 50px;
+  border: 2px solid var(--primary);
+}
+
+.cardapio-cta p {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.btn-whatsapp-large {
+  background: var(--whatsapp);
+  color: white;
+  padding: 15px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s;
+}
+
+.btn-whatsapp-large:hover {
+  background: #128c7e;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(37, 211, 102, 0.3);
+}
+
+/* CONTATO */
+.contato-section {
+  padding: 100px 0;
+  background: var(--dark);
+}
+
+.contato-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.contato-form h3,
+.contato-info h3 {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: var(--secondary);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #ccc;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: var(--light);
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--secondary);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.btn-submit {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  width: 100%;
+  transition: all 0.3s;
+}
+
+.btn-submit:hover {
+  background: var(--primary-dark);
+}
+
+.mensagem-status {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.info-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  align-items: flex-start;
+}
+
+.info-item i {
+  color: var(--secondary);
+  font-size: 1.5rem;
+  margin-top: 5px;
+}
+
+.info-item h4 {
+  margin-bottom: 5px;
+  color: var(--light);
+}
+
+.btn-whatsapp {
+  background: var(--whatsapp);
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  transition: all 0.3s;
+}
+
+.btn-whatsapp:hover {
+  background: #128c7e;
+}
+
+.redes-sociais {
+  margin-top: 30px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.social-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.2rem;
+  transition: all 0.3s;
+}
+
+.social-icon:hover {
+  transform: translateY(-5px);
+}
+
+.social-icon.instagram {
+  background: var(--instagram);
+}
+.social-icon.facebook {
+  background: var(--facebook);
+}
+.social-icon.whatsapp {
+  background: var(--whatsapp);
+}
+.social-icon.tiktok {
+  background: var(--tiktok);
+}
+
+/* LOCALIZAÇÃO */
+.localizacao-section {
+  padding: 100px 0;
+  background: var(--darker);
+}
+
+.localizacao-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+.mapa-ampliado {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+  height: 500px;
+}
+
+.mapa-ampliado iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.localizacao-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.info-card {
+  background: var(--dark);
+  padding: 25px;
+  border-radius: 10px;
+  border-left: 5px solid var(--primary);
+}
+
+.info-card h3 {
+  color: var(--secondary);
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.info-card p {
+  margin-bottom: 8px;
+  color: #bbb;
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  padding: 70px 0 30px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.footer-col h4 {
+  color: var(--secondary);
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.footer-desc {
+  color: #aaa;
+  margin: 15px 0;
+}
+
+.footer-social {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.footer-social a {
+  color: #aaa;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: var(--secondary);
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #aaa;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: var(--secondary);
+}
+
+.horarios li {
+  display: flex;
+  justify-content: space-between;
+  color: #aaa;
+}
+
+.horarios li span {
+  color: #ddd;
+}
+
+#newsletterForm {
+  display: flex;
+  margin-top: 15px;
+}
+
+#newsletterForm input {
+  flex: 1;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px 0 0 8px;
+  color: var(--light);
+}
+
+#newsletterForm button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#newsletterMsg {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 30px;
+  text-align: center;
+}
+
+.pagamento {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.pagamento-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 1.5rem;
+}
+
+.copyright {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+/* WHATSAPP FLUTUANTE */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: var(--whatsapp);
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+  z-index: 999;
+  transition: all 0.3s;
+  text-decoration: none;
+  overflow: hidden;
+  width: auto;
+  padding: 0 20px;
+}
+
+.whatsapp-float i {
+  margin-right: 10px;
+}
+
+.whatsapp-float span {
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.whatsapp-float:hover {
+  background: #128c7e;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(37, 211, 102, 0.5);
+  width: auto;
+  padding: 0 20px;
+}
+
+/* BOTÃO VOLTAR AO TOPO */
+#btnTop {
+  position: fixed;
+  bottom: 100px;
+  right: 30px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  cursor: pointer;
+  z-index: 999;
+  display: none;
+  transition: all 0.3s;
+}
+
+#btnTop:hover {
+  background: var(--primary-dark);
+  transform: translateY(-5px);
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 1024px) {
+  .sobre-content,
+  .contato-grid,
+  .localizacao-content,
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-text h1 {
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    position: fixed;
+    top: 80px;
+    right: -100%;
+    background: var(--dark);
+    flex-direction: column;
+    width: 250px;
+    padding: 30px;
+    border-radius: 0 0 0 15px;
+    box-shadow: -5px 5px 15px rgba(0, 0, 0, 0.3);
+    transition: right 0.4s;
+    gap: 20px;
+  }
+
+  nav.active {
+    right: 0;
+  }
+
+  .hero-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-hero {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .sobre-destaque {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    transform: none;
+    margin-top: 20px;
+    justify-content: center;
+  }
+
+  .whatsapp-float {
+    width: 60px;
+    height: 60px;
+    padding: 0;
+  }
+
+  .whatsapp-float span {
+    display: none;
+  }
+
+  .whatsapp-float i {
+    margin: 0;
+    font-size: 1.8rem;
+  }
+
+  .whatsapp-float:hover {
+    width: 60px;
+    padding: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .sobre-diferenciais {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .hero {
+    padding: 20px;
+  }
+}
+/*teste*/
+/* ESTILOS ESPECÍFICOS PARA O SELECT (ASSUNTO) */
+.form-group select {
+  width: 100%;
+  padding: 12px 40px 12px 15px; /* Espaço para a seta */
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: var(--light);
+  font-size: 1rem;
+  transition: all 0.3s;
+  appearance: none; /* Remove estilo padrão do navegador */
+  -webkit-appearance: none; /* Para Safari/Chrome */
+  -moz-appearance: none; /* Para Firefox */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23ff9800' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 16px;
+  cursor: pointer;
+}
+
+/* Para navegadores que não suportam appearance */
+.form-group select::-ms-expand {
+  display: none; /* Remove seta padrão do IE */
+}
+
+/* Estilo para quando o select está em foco */
+.form-group select:focus {
+  outline: none;
+  border-color: var(--secondary);
+  background-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 0 2px rgba(255, 152, 0, 0.2);
+}
+
+/* Estilo para as opções do select */
+.form-group select option {
+  background-color: var(--dark);
+  color: var(--light);
+  padding: 12px;
+  font-size: 1rem;
+}
+
+/* Para garantir que o select funcione bem no iOS */
+@media (max-width: 768px) {
+  .form-group select {
+    padding: 15px 40px 15px 15px; /* Mais padding em dispositivos móveis */
+    font-size: 16px; /* Previne zoom no iOS */
+  }
+
+  /* Melhora a experiência em dispositivos móveis */
+  .form-group select:focus {
+    font-size: 16px; /* Mantém tamanho fixo no iOS */
+  }
+}
+
+/* Estilo específico para iPhone XR e similares */
+@media only screen and (device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) {
+  .form-group select {
+    padding: 16px 45px 16px 20px;
+    font-size: 17px;
+  }
+}
+
+/* Garantir que o select seja legível em telas pequenas */
+@media (max-width: 480px) {
+  .form-group {
+    margin-bottom: 25px; /* Mais espaço entre campos */
+  }
+
+  .form-group label {
+    font-size: 15px;
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  .form-group select {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Ajuste específico para o formulário de contato em mobile */
+  .contato-form {
+    padding: 20px 15px;
+  }
+}
+
+/* Melhorar a acessibilidade do select */
+.form-group select:hover {
+  border-color: rgba(255, 152, 0, 0.3);
+}
+
+/* Estilo para quando há um valor selecionado */
+.form-group select:valid {
+  color: var(--light);
+}
+
+/* Estilo para placeholder (primeira opção) */
+.form-group select option[value=""] {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Garantir que todas as opções sejam visíveis */
+.form-group select option {
+  white-space: normal; /* Permite quebra de linha se necessário */
+  min-height: 1.2em; /* Altura mínima para legibilidade */
+  padding: 10px 15px;
+}
+
+/* Para telas muito pequenas - garantir que o texto não fique cortado */
+@media (max-width: 360px) {
+  .form-group select {
+    font-size: 15px;
+    padding: 14px 40px 14px 12px;
+  }
+
+  .form-group select option {
+    font-size: 14px;
+  }
+}
+
+/* Ajuste para garantir que o formulário inteiro seja responsivo */
+.contato-form {
+  width: 100%;
+}
+
+.form-row {
+  width: 100%;
+}
+
+/* Adicionar uma transição suave para o select */
+.form-group select {
+  transition: all 0.3s ease;
+}
+/* Classe para quando o select está aberto */
+.form-group select.select-aberto {
+  border-color: var(--secondary);
+  box-shadow: 0 0 0 3px rgba(255, 152, 0, 0.1);
+  z-index: 100; /* Garantir que fique acima de outros elementos */
+}
+
+/* Ajustes específicos para dispositivos móveis */
+.mobile-device .form-group select {
+  min-height: 50px; /* Altura mínima para facilitar toque */
+}
+
+.ios-device .form-group select {
+  /* Ajustes específicos para iOS */
+  line-height: 1.5;
+}
+
+/* Garantir que o container do formulário não quebre em telas pequenas */
+@media (max-width: 480px) {
+  .contato-grid {
+    display: block;
+  }
+
+  .contato-form,
+  .contato-info {
+    margin-bottom: 30px;
+  }
+
+  /* Garantir que o select não ultrapasse a largura da tela */
+  .form-group select {
+    max-width: 100vw;
+    box-sizing: border-box;
+  }
+}
+
+/* Ajuste para garantir que todos os textos sejam visíveis */
+.form-group select option {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  max-width: 100%;
+}
+
+/* Highlight para a opção selecionada */
+.form-group select option:checked {
+  background-color: var(--primary);
+  color: white;
+}
+
+/* Hover para opções (em navegadores que suportam) */
+.form-group select option:hover {
+  background-color: var(--primary-dark);
+}
+/* BOTÃO VOLTAR AO TOPO - DESIGN MELHORADO */
+#btnTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px; /* SEMPRE do lado direito */
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+  border: none;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 6px 20px rgba(211, 47, 47, 0.3);
+  border: 3px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+/* Ajuste para quando houver o botão do WhatsApp flutuante */
+.whatsapp-float + #btnTop {
+  bottom: 100px; /* Para não sobrepor com o botão do WhatsApp */
+}
+
+@media (max-width: 768px) {
+  #btnTop {
+    width: 55px;
+    height: 55px;
+    bottom: 25px;
+    right: 25px; /* Mantém no lado direito */
+    font-size: 1.3rem;
+  }
+
+  .whatsapp-float + #btnTop {
+    bottom: 90px; /* Ajuste para mobile */
+    right: 25px; /* Garantir que fique à direita */
+  }
+}
+
+@media (max-width: 480px) {
+  #btnTop {
+    width: 50px;
+    height: 50px;
+    bottom: 20px;
+    right: 20px; /* Mantém no lado direito */
+    font-size: 1.2rem;
+  }
+}
+
+/* Para telas muito pequenas */
+@media (max-width: 360px) {
+  #btnTop {
+    width: 45px;
+    height: 45px;
+    bottom: 15px;
+    right: 15px; /* Mantém no lado direito */
+    font-size: 1.1rem;
+  }
+}
+/* Versão simplificada */
+.hero-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.hero-close:hover {
+  background: rgba(211, 47, 47, 0.9);
+  transform: scale(1.1);
+}
+
+#reopenHero {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* FIM DOS ESTILOS DO BOTÃO DE FECHAR HERO */
+/* FIM DO ARQUIVO style.css */
